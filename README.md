@@ -1,6 +1,6 @@
-# Stefan Regensburger-Patzak - Freiberufler Website
+# RP-Intelligence GmbH Website
 
-Diese statische Website wurde für Stefan Regensburger-Patzak - Freiberufler Website erstellt und wird über GitHub Pages gehostet.
+Diese statische Website wurde für die RP-Intelligence GmbH erstellt und wird über GitHub Pages gehostet.
 
 ## Über das Projekt
 
